@@ -4,6 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.4</title>
+            <pubDate>Thu, 03 Dec 2026 09:31:20 GMT</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Gehaltsprognose für alle SSB-Entgeltgruppen. Die App schätzt Brutto und Netto für die übertragenen Dienstpläne und zeigt Zuschläge getrennt nach Dienst- und Auszahlungsmonat.
+- Übertragungsprotokoll: Ein Klick auf die gesamte Zeile öffnet die Details.
+- Folgemonate lassen sich über ein Auswahlmenü einstellen.
+]]></description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.4/Dienstplan-Assistent-1.4.dmg" length="9935904" type="application/octet-stream" sparkle:edSignature="pN7ygouOiYztxMRwKheYHebi84qYtY7BaPr0kXweol/btmnMd5TEzK8f5kNMaUfIMBj1lYp6tByxTuy6imEkCg=="></enclosure>
+        </item>
+        <item>
             <title>1.30</title>
             <pubDate>Fri, 27 Nov 2026 22:25:40 GMT</pubDate>
             <sparkle:version>31</sparkle:version>
@@ -31,6 +43,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Wlul+52JLYwF1mnHwq9kgKa+P6PoMMyF+hRfkJYjqNVAE3Wqr6iIyk3vYt/i0zMGg3X1K/QaUOqe0Yd89O7OCg==
-length: 3037
+edSignature: 1x9ESfj/ul8AO3DywDZI6ppnVLolpvqiNw8tbe9uqi2DvQ+BaMWn2osXHlMmTPjd5RnafjYJqQO1QvZjLPiXAQ==
+length: 4063
 -->
