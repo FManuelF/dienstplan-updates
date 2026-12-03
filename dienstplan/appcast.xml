@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.5.2</title>
+            <pubDate>Thu, 03 Dec 2026 19:21:18 GMT</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Urlaubsplanung BLS: Vorgegebene Einträge wie ‚frei‘ werden bei unvollständigem PDF-Text direkt aus der Vorlage erkannt.]]></description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.5.2/Dienstplan-Assistent-1.5.2.dmg" length="10539714" type="application/octet-stream" sparkle:edSignature="mlaPRQiuo3mPjb2q8qLB5zn29lUXs1ltf7S0ARKd9qo5JwADKWvYSQVtGRqqK5XtwPTr7eDerA33f8Bvt0SqAQ=="></enclosure>
+        </item>
+        <item>
             <title>1.5.1</title>
             <pubDate>Thu, 03 Dec 2026 14:52:17 GMT</pubDate>
             <sparkle:version>40</sparkle:version>
@@ -61,6 +70,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WvHtNgP7kJZbCWq62rVlutKYq528mYVNnd40a0g5K8J85etvFlpYKl7Rupxvt9/0DF2HbxbdVL3vKjl+RL3TBA==
-length: 5523
+edSignature: 5t/cmCjVk/Y5mEEfunobMkBqXInwQXEExno4W0NFmlNB+p6jwLnP/2MmjTdgH4QvwO4X4wBkObHRker4fVl1Cw==
+length: 6362
 -->
