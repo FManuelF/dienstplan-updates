@@ -4,6 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.5.3</title>
+            <pubDate>Fri, 04 Dec 2026 00:35:55 GMT</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Die Statistik zeigt nicht zugeordnete Dienste auch nach dem Wechsel zwischen Monats- und Jahresansicht korrekt an.
+- Die Urlaubsplanung merkt sich den Entwurf über Updates hinweg und kann auf Wunsch zurückgesetzt werden.
+- Schriftgröße und Fenstergrößen lassen sich individuell einstellen.
+- Die Gehaltsprognose berücksichtigt bezahlte Abwesenheiten und Urlaubskürzungen genauer und bietet eine Monatsansicht im Aufbau der SSB-Abrechnung.]]></description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.5.3/Dienstplan-Assistent-1.5.3.dmg" length="10995739" type="application/octet-stream" sparkle:edSignature="AwyMWJwoK0ZhB7evOvFPomjZtqnd+rU4zlEMdNCGmzfEU3rpU+qqari5dTCswqeW0e27s5X2pM/PwzPszpgyCA=="></enclosure>
+        </item>
+        <item>
             <title>1.5.2</title>
             <pubDate>Thu, 03 Dec 2026 19:21:18 GMT</pubDate>
             <sparkle:version>41</sparkle:version>
@@ -70,6 +82,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5t/cmCjVk/Y5mEEfunobMkBqXInwQXEExno4W0NFmlNB+p6jwLnP/2MmjTdgH4QvwO4X4wBkObHRker4fVl1Cw==
-length: 6362
+edSignature: Od1F1sAPwR8jqfpRTXVyQhkcpvmrYn9wlwFcO0/4aVsCI29s8NNtFnzwyHFTxbVcpIMtUZNCY/DONaQAP1hyCg==
+length: 7522
 -->
