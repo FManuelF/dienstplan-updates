@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.55</title>
+            <pubDate>Thu, 10 Dec 2026 00:08:22 GMT</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.55</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Kleine Änderungen an der Gehaltsprognose</description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.55/Dienstplan-Assistent-1.55.dmg" length="11074397" type="application/octet-stream" sparkle:edSignature="9k2PRfVAlK/F7yozznzT9vN39puZdXsxH9yaAN4VBIgZbyDcZ92V8skdUFBZsCxZck2p/Cw+PqHaFStFYfhZAw=="></enclosure>
+        </item>
+        <item>
             <title>1.5.3</title>
             <pubDate>Fri, 04 Dec 2026 00:35:55 GMT</pubDate>
             <sparkle:version>42</sparkle:version>
@@ -82,6 +91,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Od1F1sAPwR8jqfpRTXVyQhkcpvmrYn9wlwFcO0/4aVsCI29s8NNtFnzwyHFTxbVcpIMtUZNCY/DONaQAP1hyCg==
-length: 7522
+edSignature: 20Q33utdh+pHg2y6fn1+bNXX/rf1MxUmSNTAnZ+qcusW+V1K55C8qWuYPoTfRziQePfuBXuVrR+YTmT7auyXDg==
+length: 8233
 -->
