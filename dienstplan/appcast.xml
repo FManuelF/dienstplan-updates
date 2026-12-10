@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.5.7</title>
+            <pubDate>Thu, 10 Dec 2026 15:52:02 GMT</pubDate>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.5.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Verbesserungen</description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.5.7/Dienstplan-Assistent-1.5.7.dmg" length="11604423" type="application/octet-stream" sparkle:edSignature="D/QtdFmIvhcr//2uNTKZ9YMaWnsLra4ZRhnqpxiMiW3+WbucUKONsw9fkBiofjhZAnx7EdH7+RoiozQfbnAhBw=="></enclosure>
+        </item>
+        <item>
             <title>1.55</title>
             <pubDate>Thu, 10 Dec 2026 00:08:22 GMT</pubDate>
             <sparkle:version>44</sparkle:version>
@@ -90,7 +99,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.29/Dienstplan-Assistent-1.29.dmg" length="9163785" type="application/octet-stream" sparkle:edSignature="f7lZ2RWymlK/r6q+v/kBRdx/6+c21vWT6PHGcwv3eB9zKqsYzaQrESAVWNp3VYv24I7lnTkb10ezeGZCKc7UCw=="></enclosure>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 20Q33utdh+pHg2y6fn1+bNXX/rf1MxUmSNTAnZ+qcusW+V1K55C8qWuYPoTfRziQePfuBXuVrR+YTmT7auyXDg==
-length: 8233
+</rss>
+<!-- sparkle-signatures:
+edSignature: ytSrxOfKoFVWf2GICl0WNUbRMJ8g0Nu9Yx0XZ08CFbtVqswkayQ3Lh+jPSIIckUBeFluiWNBCNGaaQXr8NytAA==
+length: 8922
 -->
