@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.5.10</title>
+            <pubDate>Wed, 23 Dec 2026 19:27:16 GMT</pubDate>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.5.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>Weihnachtsspecial – Bis einschließlich 27. Dezember 2026 begrüßt dich ein winkender Nikolaus mit einer gelben SSB-Stadtbahn in der Hand. Dezenter Schneefall sorgt für weihnachtliche Stimmung.</li><li>Silvesterspecial – Vom 28. bis 31. Dezember 2026 erscheint eine SSB-Stadtbahn mit der Zielanzeige „2027“, einem animierten goldenen Feuerwerk und dem Schriftzug „Guten Rutsch!“.</li><li>Neujahrsspecial – Vom 1. bis 4. Januar 2027 wünscht dir die Stadtbahn mit goldenem Feuerwerk ein „Frohes Neues Jahr!“.</li><li>Automatischer Motivwechsel – Die Motive wechseln automatisch zum jeweiligen Datum. Ab dem 5. Januar 2027 erscheint wieder die gewohnte Ansicht ohne saisonale Dekoration.</li></ul>]]></description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.5.10/Dienstplan-Assistent-1.5.10.dmg" length="18233937" type="application/octet-stream" sparkle:edSignature="GrgP47xy+0e9Lkl5RlXT8y/nnWJspEint5BPMdiBuyYnOzviiZNIYqV/xS2+0EcJ4z2tFB/1UJ/Nf22BpuCJAA=="></enclosure>
+        </item>
+        <item>
             <title>1.5.9</title>
             <pubDate>Wed, 23 Dec 2026 18:50:07 GMT</pubDate>
             <sparkle:version>49</sparkle:version>
@@ -110,6 +119,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: k+RD7RUQuhxe5Q5nrE80HikpZj+ODUBYeJPQD2e9nRXUxseSC0PcGPni3GkBnb1hc5Z3YiUX9HTMkD+SrJgkBg==
-length: 9857
+edSignature: tvAaaJ1irA3gkw8AJ1abFQJyM3LXdBpBPkCqmkXjaQDUQWU0BRSklXhQvgEWs+vcuBNyr0kep58j0cAbQqMMAQ==
+length: 11272
 -->
