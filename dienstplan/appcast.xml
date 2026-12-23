@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Dienstplan-Assistent</title>
         <item>
+            <title>1.5.9</title>
+            <pubDate>Wed, 23 Dec 2026 18:50:07 GMT</pubDate>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>1.5.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>Kalenderübertragung – Anmerkungen werden nun auch bei Verfügungsdiensten und freien Tagen im Kalendertitel angezeigt, sofern „Anmerkung“ als Titelbestandteil ausgewählt ist. Bestehende Einträge werden beim nächsten Abgleich entsprechend aktualisiert.</description>
+            <enclosure url="https://github.com/FManuelF/dienstplan-updates/releases/download/v1.5.9/Dienstplan-Assistent-1.5.9.dmg" length="11657876" type="application/octet-stream" sparkle:edSignature="5BegcGu6LUv3V6EMYdYPHqgY3LzB8LlfCVFr+Y4a8MIapFJw7FqZgZnnfXIrYrxugptqplfI4Uq/I2g+iH+pAg=="></enclosure>
+        </item>
+        <item>
             <title>1.5.7</title>
             <pubDate>Thu, 10 Dec 2026 15:52:02 GMT</pubDate>
             <sparkle:version>47</sparkle:version>
@@ -101,6 +110,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ytSrxOfKoFVWf2GICl0WNUbRMJ8g0Nu9Yx0XZ08CFbtVqswkayQ3Lh+jPSIIckUBeFluiWNBCNGaaQXr8NytAA==
-length: 8922
+edSignature: k+RD7RUQuhxe5Q5nrE80HikpZj+ODUBYeJPQD2e9nRXUxseSC0PcGPni3GkBnb1hc5Z3YiUX9HTMkD+SrJgkBg==
+length: 9857
 -->
